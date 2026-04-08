@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Special Invite ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        color: white;
+    }
+
+    .container {
+        padding: 40px 20px;
+    }
+
+    img {
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        border: 5px solid white;
+        object-fit: cover;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+    }
+
+    h1 {
+        margin-top: 20px;
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 18px;
+        margin: 20px;
+    }
+
+    button {
+        padding: 12px 25px;
+        margin: 10px;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .yes {
+        background: #00ff88;
+        color: black;
+    }
+
+    .yes:hover {
+        transform: scale(1.1);
+    }
+
+    .no {
+        background: #ff4d4d;
+        color: white;
+        position: relative;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    
+    <!-- Tum dono ki photo -->
+    <img src="photo.jpg" alt="Our Photo ❤️">
+
+    <h1>Hey My Love ❤️</h1>
+
+    <p>
+        Life thodi boring ho rahi hai…<br>
+        Socha tumhare saath ek cute si cafe date ho jaye ☕🥰
+    </p>
+
+    <p><b>Will you go with me? 💖</b></p>
+
+    <button class="yes" onclick="yesClick()">Yes 😍</button>
+    <button class="no" onmouseover="moveBtn(this)">No 😜</button>
+
+</div>
+
+<script>
+function yesClick() {
+    alert("Yayyyy ❤️ Date fix! I can't wait 😍");
+}
+
+function moveBtn(btn) {
+    btn.style.position = "absolute";
+    btn.style.top = Math.random() * window.innerHeight + "px";
+    btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
